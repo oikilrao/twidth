@@ -1,0 +1,13 @@
+[package]
+name = "twidth"
+version = "0.1.0"
+edition = "2021"
+authors = ["Owen W."]
+description = "Probe terminal width and wrap text to fit it"
+license = "MIT"
+
+[dependencies]
+
+[[bin]]
+name = "twidth"
+path = "src/main.rs"
